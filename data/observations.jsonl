@@ -238,6 +238,7 @@
 {"events":1,"first_seen":"2026-12-09T05:14:32Z","ip":"31.41.91.236","jails":["caddy-ip-scans"],"last_seen":"2026-12-09T05:14:32Z"}
 {"events":1,"first_seen":"2026-11-28T08:08:34Z","ip":"31.56.54.111","jails":["caddy-ip-scans"],"last_seen":"2026-11-28T08:08:34Z"}
 {"events":1,"first_seen":"2026-11-22T15:29:07Z","ip":"31.58.51.225","jails":["caddy-ip-scans"],"last_seen":"2026-11-22T15:29:07Z"}
+{"events":1,"first_seen":"2026-12-10T12:44:46Z","ip":"31.70.96.65","jails":["caddy-ip-scans"],"last_seen":"2026-12-10T12:44:46Z"}
 {"events":1,"first_seen":"2026-11-12T17:44:58Z","ip":"31.171.152.140","jails":["caddy-ip-scans"],"last_seen":"2026-11-12T17:44:58Z"}
 {"events":2,"first_seen":"2026-10-27T17:33:32Z","ip":"31.184.195.244","jails":["caddy-ip-scans"],"last_seen":"2026-10-30T00:19:55Z"}
 {"events":1,"first_seen":"2026-11-14T13:12:04Z","ip":"32.196.38.110","jails":["caddy-ip-scans"],"last_seen":"2026-11-14T13:12:04Z"}
