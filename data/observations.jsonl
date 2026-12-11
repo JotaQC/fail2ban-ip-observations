@@ -20,6 +20,7 @@
 {"events":1,"first_seen":"2026-11-30T11:40:22Z","ip":"3.137.132.216","jails":["caddy-ip-scans"],"last_seen":"2026-11-30T11:40:22Z"}
 {"events":1,"first_seen":"2026-12-05T17:16:08Z","ip":"4.148.9.115","jails":["caddy-ip-scans"],"last_seen":"2026-12-05T17:16:08Z"}
 {"events":1,"first_seen":"2026-11-14T00:35:49Z","ip":"4.148.17.124","jails":["caddy-ip-scans"],"last_seen":"2026-11-14T00:35:49Z"}
+{"events":1,"first_seen":"2026-12-11T15:31:49Z","ip":"4.148.17.138","jails":["caddy-ip-scans"],"last_seen":"2026-12-11T15:31:49Z"}
 {"events":1,"first_seen":"2026-11-29T14:00:04Z","ip":"4.148.17.151","jails":["caddy-ip-scans"],"last_seen":"2026-11-29T14:00:04Z"}
 {"events":1,"first_seen":"2026-12-09T16:13:38Z","ip":"4.148.17.175","jails":["caddy-ip-scans"],"last_seen":"2026-12-09T16:13:38Z"}
 {"events":1,"first_seen":"2026-11-08T05:16:27Z","ip":"4.148.240.238","jails":["caddy-ip-scans"],"last_seen":"2026-11-08T05:16:27Z"}
