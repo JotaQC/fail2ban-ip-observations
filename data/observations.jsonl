@@ -883,6 +883,7 @@
 {"events":1,"first_seen":"2026-12-09T10:52:40Z","ip":"69.5.169.4","jails":["caddy-ip-scans"],"last_seen":"2026-12-09T10:52:40Z"}
 {"events":1,"first_seen":"2026-11-16T12:15:05Z","ip":"69.5.169.17","jails":["caddy-ip-scans"],"last_seen":"2026-11-16T12:15:05Z"}
 {"events":1,"first_seen":"2026-11-08T03:32:23Z","ip":"69.5.169.21","jails":["caddy-ip-scans"],"last_seen":"2026-11-08T03:32:23Z"}
+{"events":1,"first_seen":"2026-12-15T22:12:14Z","ip":"69.5.169.26","jails":["caddy-ip-scans"],"last_seen":"2026-12-15T22:12:14Z"}
 {"events":1,"first_seen":"2026-11-01T16:44:26Z","ip":"69.5.169.30","jails":["caddy-ip-scans"],"last_seen":"2026-11-01T16:44:26Z"}
 {"events":1,"first_seen":"2026-11-19T15:39:37Z","ip":"69.5.169.47","jails":["caddy-ip-scans"],"last_seen":"2026-11-19T15:39:37Z"}
 {"events":1,"first_seen":"2026-11-19T15:39:46Z","ip":"69.5.169.66","jails":["caddy-ip-scans"],"last_seen":"2026-11-19T15:39:46Z"}
