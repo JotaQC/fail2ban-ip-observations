@@ -579,6 +579,7 @@
 {"events":1,"first_seen":"2026-11-04T18:33:07Z","ip":"45.148.10.5","jails":["caddy-ip-scans"],"last_seen":"2026-11-04T18:33:07Z"}
 {"events":1,"first_seen":"2026-11-22T08:41:51Z","ip":"45.148.10.62","jails":["caddy-allowlist-get"],"last_seen":"2026-11-22T08:41:51Z"}
 {"events":1,"first_seen":"2026-11-18T15:05:03Z","ip":"45.148.10.120","jails":["caddy-allowlist-get"],"last_seen":"2026-11-18T15:05:03Z"}
+{"events":1,"first_seen":"2026-12-18T09:03:44Z","ip":"45.148.10.122","jails":["caddy-allowlist-get"],"last_seen":"2026-12-18T09:03:44Z"}
 {"events":1,"first_seen":"2026-11-01T11:10:27Z","ip":"45.148.10.125","jails":["caddy-ip-scans"],"last_seen":"2026-11-01T11:10:27Z"}
 {"events":1,"first_seen":"2026-11-13T15:59:40Z","ip":"45.148.10.171","jails":["caddy-ip-scans"],"last_seen":"2026-11-13T15:59:40Z"}
 {"events":1,"first_seen":"2026-12-10T19:38:07Z","ip":"45.148.10.218","jails":["caddy-allowlist-get"],"last_seen":"2026-12-10T19:38:07Z"}
