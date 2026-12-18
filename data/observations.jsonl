@@ -1970,6 +1970,7 @@
 {"events":1,"first_seen":"2026-10-31T14:01:08Z","ip":"193.47.62.110","jails":["caddy-ip-scans"],"last_seen":"2026-10-31T14:01:08Z"}
 {"events":1,"first_seen":"2026-10-31T14:01:02Z","ip":"193.47.62.111","jails":["caddy-ip-scans"],"last_seen":"2026-10-31T14:01:02Z"}
 {"events":1,"first_seen":"2026-12-11T01:38:47Z","ip":"193.47.62.112","jails":["caddy-ip-scans"],"last_seen":"2026-12-11T01:38:47Z"}
+{"events":1,"first_seen":"2026-12-18T11:28:56Z","ip":"193.47.62.120","jails":["caddy-allowlist-get"],"last_seen":"2026-12-18T11:28:56Z"}
 {"events":1,"first_seen":"2026-11-10T15:44:57Z","ip":"193.124.20.237","jails":["caddy-ip-scans"],"last_seen":"2026-11-10T15:44:57Z"}
 {"events":1,"first_seen":"2026-11-07T15:36:27Z","ip":"193.124.20.246","jails":["caddy-ip-scans"],"last_seen":"2026-11-07T15:36:27Z"}
 {"events":1,"first_seen":"2026-11-10T15:44:42Z","ip":"193.124.20.250","jails":["caddy-ip-scans"],"last_seen":"2026-11-10T15:44:42Z"}
