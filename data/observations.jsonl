@@ -2,6 +2,7 @@
 {"events":1,"first_seen":"2026-12-09T17:52:58Z","ip":"1.24.16.226","jails":["caddy-ip-scans"],"last_seen":"2026-12-09T17:52:58Z"}
 {"events":1,"first_seen":"2026-11-17T20:59:47Z","ip":"2.25.9.128","jails":["caddy-ip-scans"],"last_seen":"2026-11-17T20:59:47Z"}
 {"events":1,"first_seen":"2026-11-15T02:06:11Z","ip":"2.25.135.35","jails":["caddy-ip-scans"],"last_seen":"2026-11-15T02:06:11Z"}
+{"events":1,"first_seen":"2026-12-22T02:35:28Z","ip":"2.27.62.35","jails":["caddy-ip-scans"],"last_seen":"2026-12-22T02:35:28Z"}
 {"events":1,"first_seen":"2026-11-29T11:54:05Z","ip":"2.57.122.189","jails":["caddy-allowlist-get"],"last_seen":"2026-11-29T11:54:05Z"}
 {"events":1,"first_seen":"2026-12-16T20:38:20Z","ip":"2.57.122.207","jails":["caddy-ip-scans"],"last_seen":"2026-12-16T20:38:20Z"}
 {"events":1,"first_seen":"2026-12-10T06:09:18Z","ip":"2.182.117.229","jails":["caddy-ip-scans"],"last_seen":"2026-12-10T06:09:18Z"}
