@@ -84,6 +84,7 @@
 {"events":1,"first_seen":"2026-11-29T11:54:44Z","ip":"8.216.9.202","jails":["caddy-ip-scans"],"last_seen":"2026-11-29T11:54:44Z"}
 {"events":1,"first_seen":"2026-11-06T19:07:48Z","ip":"8.216.11.138","jails":["caddy-ip-scans"],"last_seen":"2026-11-06T19:07:48Z"}
 {"events":1,"first_seen":"2026-11-19T14:58:03Z","ip":"8.216.17.239","jails":["caddy-ip-scans"],"last_seen":"2026-11-19T14:58:03Z"}
+{"events":1,"first_seen":"2026-12-23T13:09:12Z","ip":"8.217.130.250","jails":["caddy-ip-scans"],"last_seen":"2026-12-23T13:09:12Z"}
 {"events":1,"first_seen":"2026-11-16T15:06:25Z","ip":"9.234.11.83","jails":["caddy-ip-scans"],"last_seen":"2026-11-16T15:06:25Z"}
 {"events":1,"first_seen":"2026-10-31T14:02:50Z","ip":"13.37.76.130","jails":["caddy-ip-scans"],"last_seen":"2026-10-31T14:02:50Z"}
 {"events":1,"first_seen":"2026-11-14T13:11:56Z","ip":"13.49.36.97","jails":["caddy-ip-scans"],"last_seen":"2026-11-14T13:11:56Z"}
